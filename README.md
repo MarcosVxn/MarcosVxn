@@ -1,6 +1,6 @@
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=180&section=header&text=Olá,%20sou%20o%20Marcos%20👻&fontSize=28&fontColor=000000&animation=twinkling"/>
-</h1>
+<p align="center">
+  <img width="100%" src="./assets/banner.png" alt="Marcos Vinicius, Back-End Developer e estudante de AI Engineering"/>
+</p>
 
 <p align="center">
   <strong>Backend Development • Java • AI Engineering • AWS</strong>
@@ -111,7 +111,7 @@ Alguns projetos que fazem parte da minha trajetória:
 
 <p align="center">
   <img
-    src="https://ghstats.dev/api/card?username=MarcosVxn&bg=FFFFFF&text=000000&title_color=000000&icon_color=000000&border_color=000000&hide_border=true&hide=issues,streak,week,trend,avg,active_day,grade,contributions,repos,followers"
+    src="https://github-stats-extended.vercel.app/api?username=MarcosVxn&hide=issues,contribs&hide_rank=true&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=000000&text_color=000000&icon_color=000000"
     alt="GitHub activity statistics"
   />
 </p>
@@ -145,8 +145,8 @@ Alguns projetos que fazem parte da minha trajetória:
 ## 📫 Contato
 
 <p align="center">
-  <a href="https://github.com/MarcosVxn">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+  <a href="https://www.tiktok.com/@marcos_vxn">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=FFFFFF"/>
   </a>
   <a href="https://www.instagram.com/marcosvxn_/">
     <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF"/>
