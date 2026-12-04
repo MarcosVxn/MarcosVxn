@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/banner.png" alt="Marcos Vinicius, Back-End Developer e estudante de AI Engineering"/>
+  <img width="100%" src="./assets/banner_github.png" alt="Marcos Vinicius, Back-End Developer e estudante de AI Engineering"/>
 </p>
 
 <p align="center">
