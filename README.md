@@ -146,7 +146,7 @@ Alguns projetos que fazem parte da minha trajetória:
 
 <p align="center">
   <a href="https://marcosvxn.com">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF"/>
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEgMCAzMCAzMCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMTYgMHY3TTE4IDE5bDYtNSAxLTlNMTggMjBsNy0xIDIgNk0xNyAyMmw1IDIgMCA1TTE0IDE5bC02LTUtMS05TTE0IDIwbC03LTEtMiA2TTE1IDIybC01IDIgMCA1Ii8%2BPC9nPjxlbGxpcHNlIGN4PSIxNiIgY3k9IjEyIiByeD0iNC41IiByeT0iNiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iMjAuNTAwIiByPSIyLjgwMCIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg%3D%3D"/>
   </a>
   <a href="https://www.tiktok.com/@marcos_vxn">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=FFFFFF"/>
