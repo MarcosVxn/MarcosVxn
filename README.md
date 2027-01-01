@@ -10,7 +10,7 @@
 
 ## 👨‍💻 Sobre Mim
 
-<img align="right" alt="Marcos Coding GIF" width="280" src="https://raw.githubusercontent.com/MarcosVxn/MarcosVxn/main/assets/coding.gif">
+<img align="right" alt="Ilustração animada em preto e branco: homem de quimono com os cabelos ao vento" width="280" src="./assets/perfil.gif">
 
 Estudante de **Análise e Desenvolvimento de Sistemas**, interessado em desenvolvimento de software, Inteligência Artificial e Cloud Computing.
 
