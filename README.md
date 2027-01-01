@@ -145,6 +145,9 @@ Alguns projetos que fazem parte da minha trajetória:
 ## 📫 Contato
 
 <p align="center">
+  <a href="https://marcosvxn.com">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF"/>
+  </a>
   <a href="https://www.tiktok.com/@marcos_vxn">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=FFFFFF"/>
   </a>
